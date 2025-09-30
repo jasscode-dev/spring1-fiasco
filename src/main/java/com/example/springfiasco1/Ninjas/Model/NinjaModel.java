@@ -1,4 +1,5 @@
-package com.example.springfiasco1;
+package com.example.springfiasco1.Ninjas.Model;
+import com.example.springfiasco1.Missoes.Model.MissoesModel;
 import jakarta.persistence.*;
 
 @Entity //Transforma uma class em uma entidade do DB
@@ -11,6 +12,9 @@ public class NinjaModel  {
     private String name;
     private String email;
     private int age;
+    @ManyToOne //uma missao para um ninja
+    @JoinColumn(name="id_missoes") //chave estrangeira
+    private MissoesModel missoes;
 
     public NinjaModel() {
     }

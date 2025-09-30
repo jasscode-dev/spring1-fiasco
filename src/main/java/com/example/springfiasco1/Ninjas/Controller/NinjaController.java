@@ -1,4 +1,4 @@
-package com.example.springfiasco1;
+package com.example.springfiasco1.Ninjas.Controller;
 
 
 import org.springframework.web.bind.annotation.GetMapping;
